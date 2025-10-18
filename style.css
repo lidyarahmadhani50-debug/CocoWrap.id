@@ -1,0 +1,228 @@
+/* 🌿 GENERAL STYLE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f7f8f5;
+  color: #2f3d2c;
+  overflow-x: hidden;
+}
+
+/* 🌿 NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  backdrop-filter: blur(16px) saturate(160%);
+  background-color: rgba(255, 255, 255, 0.4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  z-index: 999;
+  transition: all 0.3s ease;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #2f6045;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2f3d2c;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Efek garis bawah animasi */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background-color: #3b7a57;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #3b7a57;
+}
+
+/* 🌿 HERO SECTION */
+.hero {
+  padding-top: 140px;
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(247, 248, 245, 0.9),
+      rgba(247, 248, 245, 0.95)
+    ),
+    url("https://images.unsplash.com/photo-1600508774397-1b4bdfc9b3a2?auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  color: #2f6045;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #4c5a4b;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.hero button {
+  background-color: #3b7a57;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero button:hover {
+  background-color: #2f6045;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(47, 96, 69, 0.2);
+}
+
+/* Contact Section */
+.contact {
+  padding: 5rem 7%;
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.contact h2 {
+  color: var(--primary);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contact p {
+  margin-bottom: 2.5rem;
+  color: #ddd;
+}
+
+.contact form {
+  max-width: 600px;
+  margin: auto;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  outline: 2px solid var(--primary);
+  background-color: #222;
+  color: #fff;
+}
+
+.btn-contact {
+  display: inline-block;
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-contact:hover {
+  background-color: #a27447;
+  transform: translateY(-3px);
+}
+
+.form-status {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #9df39d;
+}
+/* Kunci tampilan home & contact biar 100% viewport */
+section#home,
+section#contact {
+  height: 100vh !important;
+  min-height: 100vh !important;
+  overflow: hidden !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Pastikan body tidak bisa discroll ketika di home/kontak */
+body.lock-scroll {
+  overflow: hidden !important;
+  height: 100vh !important;
+}
+
+/* Untuk debugging biar tahu area aktif */
+/* section { outline: 1px dashed rgba(0,0,0,0.1); } */

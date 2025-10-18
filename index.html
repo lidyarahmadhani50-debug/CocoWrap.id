@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CocoWrap – Eco Packaging</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font & AOS -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      font-family: "Inter", sans-serif;
+      scroll-behavior: smooth;
+      background-color: #f5f9f6;
+    }
+
+    /* 🌿 Horizontal wrapper */
+    .slider-container {
+      display: flex;
+      width: 600vw; /* 6 slide */
+      transition: transform 0.8s ease-in-out;
+    }
+
+        section {
+      width: 100vw;
+      flex-shrink: 0;
+    }
+
+    /* Hanya bagian HOME yang fullscreen */
+    .hero-bg {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      position: relative;
+      background-image: url('https://images.unsplash.com/photo-1617957798834-7e6e2c66f5ea?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    nav a {
+      color: #2f3d2c;
+      font-weight: 500;
+      transition: 0.3s;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    nav a.active, nav a:hover {
+      background-color: #3b7a57;
+      color: white;
+    }
+
+    h1, h2, h3 {
+      font-family: "Playfair Display", serif;
+    }
+
+    .hero-bg {
+      background-image: url('https://images.unsplash.com/photo-1617957798834-7e6e2c66f5ea?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f5f9f6] text-[#2f3d2c]">
+
+
+  
+
+  <!-- 🌿 Navbar -->
+  <header class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+    <nav class="flex items-center justify-between px-8 py-4">
+      <h1 class="text-2xl font-bold text-green-800">CocoWrap</h1>
+      <ul class="flex space-x-4">
+        <li><a href="#home" class="nav-link active" data-slide="0">Home</a></li>
+        <li><a href="#about" class="nav-link" data-slide="1">Tentang</a></li>
+        <li><a href="#products" class="nav-link" data-slide="2">Produk</a></li>
+        <li><a href="#team" class="nav-link" data-slide="3">Tim</a></li>
+        <li><a href="#media" class="nav-link" data-slide="4">Publikasi</a></li>
+        <li><a href="#contact" class="nav-link" data-slide="5">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🌴 Horizontal Slides -->
+  <div id="slider" class="slider-container">
+
+<!-- 🌿 COCOWRAP GREEN ORBIT HERO -->
+<section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden font-serif bg-[#1e2e26] text-[#fefcf8]">
+  <!-- 🍃 Background -->
+  <div class="absolute inset-0 -z-10">
+    <img src="https://images.unsplash.com/photo-1620912189869-6d0d9c1e048c?auto=format&fit=crop&w=1920&q=80"
+         class="w-full h-full object-cover brightness-[0.4] opacity-0 transition-opacity duration-700"
+         alt="Coconut fiber background"
+         onload="this.style.opacity='1'">
+    <div class="absolute inset-0 bg-gradient-to-b from-[#1b3a2a]/70 via-[#2b4f38]/60 to-[#1e2e26]/80"></div>
+  </div>
+
+<!-- 🍂 Floating Emojis -->
+  <div class="absolute inset-0 pointer-events-none overflow-hidden">
+    <div class="absolute top-16 left-12 text-green-400/70 text-4xl animate-[float_9s_ease-in-out_infinite]">🍃</div>
+    <div class="absolute top-1/2 right-16 text-green-300/60 text-5xl animate-[float_11s_ease-in-out_infinite_reverse]">🌞</div>
+    <div class="absolute bottom-16 left-1/3 text-green-500/70 text-3xl animate-[float_13s_ease-in-out_infinite]">🌿</div>
+  </div>
+
+  <!-- 🌾 Content -->
+  <div class="container relative z-10 flex flex-col md:flex-row items-center justify-center gap-12 px-6 md:px-12">
+
+  <!-- 🌿 Container -->
+  <div class="container relative z-10 flex flex-col md:flex-row items-center justify-center gap-12 px-6 md:px-12">
+
+    <!-- 🪴 Text Area -->
+    <div class="flex-1 text-center md:text-left space-y-6">
+      <p class="text-[#c2e8c1] text-lg md:text-xl font-semibold tracking-wide">🌿 Hallo Selamat Datang di</p>
+      <h1 class="text-5xl md:text-6xl font-bold leading-tight text-[#f5f3ef] drop-shadow-xl">
+        <span id="typing-text">CocoWrap</span><span class="cursor text-[#c2e8c1]">|</span>
+      </h1>
+      <p class="text-xl text-[#f9f9f9]/90 font-sans">
+        Inovasi ramah lingkungan berbasis serat sabut kelapa yang diolah melalui proses delignifikasi dan pembentukan lembaran biodegradable menjadi kemasan elegan, kuat, dan 100% biodegradable 🌏✨
+      </p>
+
+      <!-- Buttons -->
+      <div class="flex flex-wrap justify-center md:justify-start gap-4">
+        <a href="https://id.shp.ee/akLvFhn" target="_blank"
+          class="glow-genz-button bg-[#89c997] hover:bg-[#76b784] text-[#1a2c1e] font-semibold px-8 py-3 rounded-full 
+                 shadow-md transition-all duration-300 hover:shadow-green-300/30 hover:scale-105">
+          🌿 Belanja Sekarang
+        </a>
+        <a href="#" 
+   class="nav-link bg-white/20 border border-white/40 text-white px-6 py-3 rounded-full hover:bg-white/30 transition-all duration-300 hover:scale-105"
+   data-slide="1">
+  Pelajari Lebih Lanjut
+</a>
+
+      </div>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4 justify-center md:justify-start mt-6">
+        <a href="#" class="hero-social-icon text-[#c2e8c1] hover:text-[#a0d9a2] transition-all duration-300">
+          <i class="fab fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="#" class="hero-social-icon text-[#c2e8c1] hover:text-[#a0d9a2] transition-all duration-300">
+          <i class="fab fa-instagram text-2xl"></i>
+        </a>
+        <a href="#" class="hero-social-icon text-[#c2e8c1] hover:text-[#a0d9a2] transition-all duration-300">
+          <i class="fab fa-tiktok text-2xl"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- 🌿 Orbiting Images -->
+<div class="avatar-container relative w-[400px] h-[400px] mx-auto">
+  <!-- 🌞 Center (contoh logo atau gambar utama) -->
+  <div class="sun-core w-[180px] h-[180px] rounded-full overflow-hidden border-4 border-[#a5d6a7]/40 shadow-[0_0_40px_#a5d6a777] bg-[#1e2e26] flex items-center justify-center">
+    <img src="gambar/2.png"
+         alt="Center Image" class="w-full h-full object-cover rounded-full">
+  </div>
+
+        <!-- 🌀 Orbiting Images -->
+  <img class="orbit-img random-orbit" src="gambar/7.png" alt="Orbit 1">
+  <img class="orbit-img random-orbit" src="gambar/4.png" alt="Orbit 2">
+  <img class="orbit-img random-orbit" src="gambar/5.png" alt="Orbit 3">
+  <img class="orbit-img random-orbit" src="gambar/3.png" alt="Orbit 5">
+  <img class="orbit-img random-orbit" src="gambar/6.png" alt="Orbit 7">
+  <img class="orbit-img random-orbit" src="gambar/8.png" alt="Orbit 8">
+</div>
+
+</section>
+
+<!-- 🌿 Styles -->
+<style>
+  html, body {
+    margin:0;
+    padding:0;
+    background:var(--bg);
+    color:#fff;
+    overflow-x:hidden; /* cukup blok scroll horisontal */
+  }
+
+  avatar-container {
+    position:relative;
+    width:420px;
+    height:420px;
+    display:block;
+    perspective:900px;
+  }
+
+   .typing-title {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #a5d6a7;
+    width: 0;
+    animation: typing 3.5s steps(9, end) forwards, blink 0.7s step-end infinite alternate;
+  }
+
+  @keyframes typing {
+    from { width: 0; }
+    to { width: 10ch; }
+  }
+
+  @keyframes blink {
+    50% { border-color: transparent; }
+  }
+
+  .cursor {
+    display: inline-block;
+    color: #a5d6a7;
+    margin-left: 4px;
+    animation: blink-cursor 1s step-end infinite;
+  }
+
+  @keyframes blink-cursor {
+    50% { opacity: 0; }
+  }
+
+  .sun-core {
+    position:absolute;
+    left:50%; top:50%;
+    width:170px; height:170px;
+    transform:translate(-50%,-50%);
+    border-radius:50%;
+    overflow:hidden;
+    z-index:20;
+    border: 3px solid rgba(165,214,167,0.3);
+    box-shadow: 0 0 60px #a5d6a777, 0 0 90px #81c78455;
+    display:flex; align-items:center; justify-content:center;
+    background: radial-gradient(circle, #2e4638 0%, #1e2e26 90%);
+    animation: pulse-glow 4s ease-in-out infinite;
+  }
+
+  .sun-core img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+  .orbit-img {
+   position:absolute;
+    top:0; left:0;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 0 18px rgba(165,214,167,0.25);
+    filter:drop-shadow(0 0 8px rgba(165,214,167,0.25));
+    transform-origin:center center;
+    transition: transform .18s ease, box-shadow .18s ease;
+    visibility:hidden; /* sembunyi sampai JS siap, mencegah flicker */
+    will-change: left, top, transform;
+    pointer-events:auto;
+  }
+
+  .orbit-img:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 25px #b9f6ca, 0 0 60px #a5d6a7;
+  }
+
+  @keyframes orbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+</style>
+
+<!-- 🌿 Random Orbit Script -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+  const container = document.querySelector('.avatar-container');
+  const orbits = Array.from(document.querySelectorAll('.random-orbit'));
+
+  if (!container || orbits.length === 0) return;
+
+  // parameter
+  const minRadius = 90;   // jarak minimum dari pusat
+  const maxRadius = 180;  // jarak maksimum dari pusat
+  const minSize = 36;
+  const maxSize = 72;
+  const minSpeed = 0.3;   // rad/s (lebih kecil = lebih lambat)
+  const maxSpeed = 1.0;
+
+  // compute container geometry
+  let rect = container.getBoundingClientRect();
+  const center = () => ({ x: rect.left + rect.width/2, y: rect.top + rect.height/2 });
+
+  // store runtime params per orbit
+  const items = orbits.map((el, i) => {
+    const radius = minRadius + Math.random() * (maxRadius - minRadius);
+    const size = Math.round(minSize + Math.random() * (maxSize - minSize));
+    const speed = minSpeed + Math.random() * (maxSpeed - minSpeed);
+    const direction = Math.random() > 0.5 ? 1 : -1; // 1 = CCW, -1 = CW (or vice versa)
+    const angle = Math.random() * Math.PI * 2; // initial angle (radians)
+    const depth = Math.round((radius - minRadius) / (maxRadius - minRadius) * 100); // depth for z-index feel
+
+    // ensure element styles
+    el.style.width = size + 'px';
+    el.style.height = size + 'px';
+    el.style.position = 'absolute';
+    el.style.visibility = 'hidden'; // keep hidden until first frame placed
+
+    return { el, radius, size, speed, direction, angle, depth };
+  });
+
+  // on resize update rect
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => { rect = container.getBoundingClientRect(); }, 120);
+  });
+
+  // animation loop
+  let last = performance.now();
+  function tick(now) {
+    const dt = (now - last) / 1000; // seconds
+    last = now;
+    const c = center();
+
+    items.forEach(item => {
+      item.angle += item.direction * item.speed * dt; // update angle
+
+      // compute absolute x,y (relative to viewport)
+      const xAbs = c.x + item.radius * Math.cos(item.angle);
+      const yAbs = c.y + item.radius * Math.sin(item.angle);
+
+      // convert to coordinates relative to container (so we can use left/top)
+      const left = xAbs - rect.left - item.size / 2;
+      const top = yAbs - rect.top - item.size / 2;
+
+      // set styles
+      item.el.style.left = left + 'px';
+      item.el.style.top = top + 'px';
+
+      // z-index: nearer radius -> higher z-index (so larger radius usually looks behind)
+      item.el.style.zIndex = 50 + Math.round((maxRadius - item.radius)); // tweak as wanted
+
+      // subtle 3D depth transform (optional)
+      const scaleDepth = 0.85 + (1 - (item.radius - minRadius) / (maxRadius - minRadius)) * 0.25;
+      item.el.style.transform = `scale(${scaleDepth})`;
+
+      // show element after first placement (prevents flicker)
+      if (item.el.style.visibility === 'hidden') item.el.style.visibility = 'visible';
+    });
+
+    requestAnimationFrame(tick);
+  }
+
+  // kick-off
+  last = performance.now();
+  requestAnimationFrame(tick);
+});
+</script>
+
+
+<!-- 🌸 FEATURE SECTION -->
+<section id="features" class="py-20 bg-white text-center">
+  <h2 class="text-4xl font-bold text-green-800 mb-12">Kenapa Harus Pilih <span class="text-green-600">CocoWrap?</span></h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto px-6">
+    <div class="p-8 bg-gradient-to-br from-green-50 to-yellow-50 rounded-3xl shadow-md hover:shadow-xl transition-all hover:scale-105">
+      <div class="text-5xl mb-4">🌿</div>
+      <h3 class="text-2xl font-semibold text-green-700 mb-2">Eco-Friendly</h3>
+      <p class="text-gray-600">Dibuat dari sabut kelapa alami yang bisa terurai sepenuhnya tanpa mencemari bumi.</p>
+    </div>
+    <div class="p-8 bg-gradient-to-br from-emerald-50 to-green-100 rounded-3xl shadow-md hover:shadow-xl transition-all hover:scale-105">
+      <div class="text-5xl mb-4">💪</div>
+      <h3 class="text-2xl font-semibold text-green-700 mb-2">Kuat & Estetik</h3>
+      <p class="text-gray-600">Desain natural yang elegan namun tetap tangguh untuk berbagai keperluan.</p>
+    </div>
+    <div class="p-8 bg-gradient-to-br from-lime-50 to-green-100 rounded-3xl shadow-md hover:shadow-xl transition-all hover:scale-105">
+      <div class="text-5xl mb-4">🤍</div>
+      <h3 class="text-2xl font-semibold text-green-700 mb-2">100% Lokal</h3>
+      <p class="text-gray-600">Dikembangkan oleh tim muda Indonesia — mendukung ekonomi sirkular lokal.</p>
+    </div>
+  </div>
+
+    <!-- Decorative Floating Emojis -->
+  <div class="absolute top-12 left-16 animate-float text-3xl">☀️</div>
+  <div class="absolute bottom-20 right-20 animate-bounce-slow text-4xl"🍃></div>
+  <div class="max-w-4xl mx-auto px-6 mt-20">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl hover:scale-105 transition-all">
+        <div class="text-5xl mb-4">🌴</div>
+        <h3 class="text-2xl font-semibold text-green-700 mb-2">Natural Design</h3>
+        <p class="text-gray-600">Desain alami dengan sentuhan tropis yang membuat setiap kemasan tampil menawan.</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl hover:scale-105 transition-all">
+        <div class="text-5xl mb-4">🌍</div>
+        <h3 class="text-2xl font-semibold text-green-700 mb-2">Eco Movement</h3>
+        <p class="text-gray-600">Kami mengajak generasi muda bergerak bersama melawan polusi plastik 💪</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl hover:scale-105 transition-all">
+        <div class="text-5xl mb-4">✨</div>
+        <h3 class="text-2xl font-semibold text-green-700 mb-2">Sustainable Style</h3>
+        <p class="text-gray-600">Gaya hidup berkelanjutan bukan tren — tapi masa depan yang fun & fashionable.</p>
+      </div>
+    </div>
+  </div>
+
+<!-- 🌀 Animation Keyframes -->
+<style>
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+@keyframes bounce-slow { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-15px)} }
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-bounce-slow { animation: bounce-slow 7s ease-in-out infinite; }
+</style>
+
+<!-- 🍃 ANIMATIONS -->
+<style>
+@keyframes float {
+  0%,100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes float-delay {
+  0%,100% { transform: translateY(0px); }
+  50% { transform: translateY(10px); }
+}
+@keyframes bounce-slow {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-float-delay { animation: float-delay 8s ease-in-out infinite; }
+.animate-bounce-slow { animation: bounce-slow 5s ease-in-out infinite; }
+</style>
+
+<!-- 🌾 ABOUT -->
+<div id="about" class="py-24 px-8 text-center overflow-y-auto h-screen">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-4xl font-serif font-bold mb-6">Tentang CocoWrap</h2>
+    <p class="max-w-3xl mx-auto text-lg leading-relaxed mb-12">
+      CocoWrap lahir dari ide sederhana untuk mengubah limbah sabut kelapa menjadi sesuatu yang bermanfaat.
+      Kami percaya bahwa inovasi berkelanjutan bisa dimulai dari bahan alami yang sering dianggap tidak bernilai.
+      Produk ini tidak hanya membantu mengurangi pencemaran plastik, tetapi juga mendukung konsep <em>zero waste</em> karena hasil uraian CocoWrap dapat dijadikan kompos.
+      Selain itu, CocoWrap memiliki sifat hidrofobik, tahan lembab, serta dapat terurai dalam waktu sekitar tiga bulan.
+      Melalui pemanfaatan limbah sabut kelapa dari UMKM lokal Jogja, CocoWrap tidak hanya membawa solusi ramah lingkungan,
+      tetapi juga berkontribusi pada pemberdayaan masyarakat sekitar.
+      <br><br>
+      Visi kami adalah menciptakan masa depan di mana kemasan tidak hanya melindungi produk, tapi juga menjaga bumi.
+    </p>
+
+    <!-- 🌿 SUSTAINABILITY IMPACT (sekarang di dalam About) -->
+    <div class="bg-[#F8F4EC] py-20 px-6 md:px-16 text-gray-800 rounded-3xl shadow-lg">
+      <div class="max-w-5xl mx-auto text-center">
+        <h3 class="text-4xl font-semibold text-green-900 mb-4">Sustainability Impact</h3>
+        <p class="text-lg text-green-700 mb-10">
+          Setiap lembar CocoWrap adalah langkah kecil untuk bumi.
+        </p>
+        <p class="max-w-3xl mx-auto text-gray-700 leading-relaxed mb-16">
+          CocoWrap hadir sebagai solusi nyata untuk kemasan ramah lingkungan. Terbuat dari limbah sabut kelapa yang dihasilkan oleh UMKM lokal di Yogyakarta, bahan tersebut kemudian diolah menjadi kemasan inovatif yang elegan dan biodegradable. Setiap produk CocoWrap berkontribusi dalam mengurangi ketergantungan terhadap plastik sekali pakai. Kami percaya bahwa keberlanjutan bukan hanya tentang bahan alami, tetapi tentang sistem yang kembali pada alam tanpa meninggalkan jejak.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
+          <div class="bg-white rounded-2xl shadow-md p-8 flex items-start gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-green-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582A9.98 9.98 0 0112 2a9.98 9.98 0 017.418 7H20V4h-4" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 20v-5h-.582A9.98 9.98 0 0112 22a9.98 9.98 0 01-7.418-7H4v5h4" />
+            </svg>
+            <p class="text-left font-medium text-gray-800">
+              Menggantikan hingga 120 kg plastik per tahun
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-md p-8 flex items-start gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-green-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 2C7 7 4 12 4 16c0 4 4 6 8 6s8-2 8-6c0-4-3-9-8-14z" />
+            </svg>
+            <p class="text-left font-medium text-gray-800">
+              100% biodegradable & compostable dalam ±3 bulan
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-md p-8 flex items-start gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-green-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9h14v12M9 9V3h6v6" />
+            </svg>
+            <p class="text-left font-medium text-gray-800">
+              Sabut kelapa hasil olahan UMKM lokal Jogja
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-md p-8 flex items-start gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-green-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.05 11A8 8 0 0112 4V1l4 4-4 4V6a6 6 0 00-6 6h-1.95zM19.95 13A8 8 0 0112 20v3l-4-4 4-4v3a6 6 0 006-6h1.95z" />
+            </svg>
+            <p class="text-left font-medium text-gray-800">
+              Berbasis circular economy: dari limbah menjadi nilai
+            </p>
+          </div>
+        </div>
+
+        <h3 class="text-2xl font-semibold text-green-900 mb-4">Circular Economy</h3>
+        <p class="max-w-3xl mx-auto text-gray-700 leading-relaxed">
+          CocoWrap tumbuh dari prinsip circular economy — setiap bahan yang
+          digunakan berasal dari limbah, diolah menjadi produk bernilai guna,
+          dan akhirnya dapat kembali ke alam tanpa residu. Dengan sistem ini,
+          CocoWrap tidak hanya menghadirkan kemasan yang fungsional, tetapi
+          juga berkontribusi dalam menjaga keseimbangan lingkungan dan
+          memberdayakan masyarakat lokal.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 🌿 PRODUK UTAMA -->
+<section id="product" class="py-28 px-6 md:px-16 bg-[#F9F8F3] text-gray-800 relative overflow-hidden">
+  <!-- Background Decoration -->
+  <div class="absolute top-0 left-0 w-72 h-72 bg-green-200 rounded-full blur-3xl opacity-40 -z-10"></div>
+  <div class="absolute bottom-0 right-0 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-30 -z-10"></div>
+
+  <!-- Header -->
+  <div class="text-center mb-16">
+    <h2 class="inline-block bg-green-800 text-white text-4xl font-serif px-8 py-3 rounded-2xl shadow-md">
+      Produk Kami
+    </h2>
+    <p class="text-lg text-green-700 mt-4 max-w-2xl mx-auto">
+      Kemasan alami yang mengubah limbah menjadi nilai dengan desain elegan, bahan berkelanjutan, dan kinerja maksimal.
+    </p>
+  </div>
+
+  <!-- Konten Produk -->
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+    <!-- Gambar Produk -->
+    <div class="relative group">
+      <img src="gambar/Produk CocoWrap.jpg"
+           alt="Produk CocoWrap"
+           class="rounded-3xl shadow-2xl w-full transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 rounded-3xl bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+    </div>
+
+    <!-- Detail Produk -->
+    <div class="text-left space-y-8">
+      <h3 class="text-3xl font-bold text-green-900">CocoWrap – Eco Wrap Sheet</h3>
+      <p class="text-gray-700 leading-relaxed text-lg">
+        <strong>CocoWrap</strong> adalah kemasan inovatif berbahan dasar <em>coconut fiber</em> dan <em>PVA organik biodegradable</em>. 
+        Dirancang untuk memberikan perlindungan optimal tanpa meninggalkan jejak lingkungan.
+        Ideal untuk membungkus makanan, produk organik, hadiah, atau barang kecil lainnya dengan tampilan yang elegan dan ramah lingkungan.
+      </p>
+
+      <!-- 🌿 SPESIFIKASI, PENGGUNAAN & DAMPAK -->
+
+    <!-- ✨ Spesifikasi -->
+    <div class="info-card bg-white rounded-2xl shadow-lg p-8 border border-green-100 transition-all duration-300">
+      <h4 class="text-2xl font-semibold text-green-800 mb-4">✨ Spesifikasi & Fitur</h4>
+      <ul class="text-gray-700 space-y-3 list-disc list-inside text-left">
+        <li>Ukuran: 24x38 cm</li>
+        <li>Ketebalan: ±1 mm, ringan & fleksibel</li>
+        <li>Material: Sabut kelapa kering, PVA alami, beeswax</li>
+        <li><em>biodegradable</em> & <em>compostable</em></li>
+        <li>Tahan lembap, kuat, dan lentur</li>
+      </ul>
+    </div>
+
+    <!-- 🌱 Cara Penggunaan -->
+    <div class="info-card bg-green-50 rounded-2xl shadow-lg p-8 border border-green-100 transition-all duration-300">
+      <h4 class="text-2xl font-semibold text-green-800 mb-4">🌱 Cara Penggunaan</h4>
+      <ol class="list-decimal list-inside text-gray-700 space-y-3 text-left">
+        <li>Pastikan produk yang akan dibungkus dalam kondisi kering.</li>
+        <li>Buka lembar <strong>CocoWrap</strong> dan letakkan barang di tengah.</li>
+        <li>Bungkus dengan lembut dan rekatkan dengan tali alami atau pita serat kelapa.</li>
+        <li>Setelah digunakan, <strong>komposkan</strong> CocoWrap atau biarkan terurai alami di tanah.</li>
+      </ol>
+    </div>
+
+    <!-- 🌍 Dampak Positif -->
+    <div class="info-card bg-green-800 text-white rounded-3xl shadow-lg p-8 transition-all duration-300 border border-green-700/40">
+      <h4 class="text-2xl font-semibold mb-4">🌍 Dampak Positif</h4>
+      <p class="text-green-50 leading-relaxed">
+        Dengan setiap penggunaan CocoWrap, kamu turut membantu mengurangi sampah plastik dan mendukung UMKM lokal.
+        Produk ini mendukung konsep <em>zero waste</em> dan <strong>circular economy</strong>, 
+        memastikan setiap kemasan memiliki akhir yang baik untuk kembali ke alam 🌏✨
+      </p>
+    </div>
+
+  </div>
+
+<!-- ✨ Efek Interaktif (Hover + Tap) -->
+<style>
+  .info-card {
+    transform: translateY(0);
+  }
+
+  .info-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(34, 197, 94, 0.25);
+  }
+
+  @media (hover: none) {
+    .info-card:active {
+      transform: scale(1.03);
+      box-shadow: 0 10px 20px rgba(34, 197, 94, 0.3);
+    }
+  }
+</style>
+
+
+  <!-- 🛍️ Marketplace Section -->
+<section class="relative w-full flex flex-col items-center justify-center text-center mt-24 py-16">
+<div class="max-w-5xl mx-auto text-center">
+
+  <!-- Hiasan kecil opsional -->
+  <div class="absolute left-1/2 -translate-x-1/2 top-0 text-green-200 text-5xl opacity-30 animate-pulse select-none">
+    🍃
+  </div>
+
+  <!-- Judul -->
+  <h3 class="text-3xl md:text-4xl font-bold text-green-800 mt-10">
+    🌿 Dapatkan <span class="text-green-700">CocoWrap</span> Sekarang
+  </h3>
+
+  <p class="text-gray-600 text-lg mt-2 max-w-2xl mx-auto">
+    Dukung gaya hidup berkelanjutan dengan membeli <strong>CocoWrap</strong> melalui marketplace favoritmu 💚
+  </p>
+
+  <!-- Tombol Marketplace -->
+  <div class="flex flex-wrap justify-center gap-6 mt-8">
+
+    <!-- Toko Pedia -->
+    <a href="https://vt.tokopedia.com/t/ZSHvRVfQJpkeR-4M00F/" target="_blank"
+      class="flex items-center gap-3 bg-gradient-to-r from-green-600 to-green-700 text-white px-7 py-4 rounded-2xl shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300">
+      <img src="gambar/tokopedia.png" alt="Shopee" class="h-6 w-auto">
+      <span class="font-semibold">TokoPedia</span>
+    </a>
+
+    <!-- Shopee -->
+    <a href="https://id.shp.ee/4em5AQn" target="_blank"
+      class="flex items-center gap-2 bg-[#FF5722] hover:bg-[#ff6a3c] text-white font-medium px-6 py-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopee_logo.svg" alt="Shopee" class="h-6 w-auto">
+      <span class="font-semibold">Shopee</span>
+    </a>
+
+  <!-- Floating Leaf Accent -->
+  <div class="absolute top-10 left-10 text-green-300 text-5xl opacity-20 animate-bounce">🍃</div>
+  <div class="absolute bottom-10 right-10 text-green-300 text-4xl opacity-20 animate-bounce delay-200">🌱</div>
+</section>
+
+<!-- ✨ Hover Animation -->
+<style>
+  .market-card {
+    transform: translateY(0);
+    transition: all 0.3s ease;
+  }
+
+  .market-card:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(34, 197, 94, 0.25);
+  }
+</style>
+</section>
+
+  <!-- 🌿 TIM KAMI -->
+<section id="team" class="relative py-24 bg-gradient-to-b from-green-50 via-white to-green-50 overflow-hidden" data-aos="fade-up">
+  <!-- Dekorasi Background -->
+  <div class="absolute top-0 left-0 w-72 h-72 bg-green-200 rounded-full blur-3xl opacity-30 -z-10"></div>
+  <div class="absolute bottom-0 right-0 w-96 h-96 bg-green-100 rounded-full blur-3xl opacity-40 -z-10"></div>
+
+  <!-- Kontainer Utama -->
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <!-- Header -->
+    <div class="mb-16">
+      <h2 class="inline-block bg-green-800 text-white text-4xl md:text-5xl font-serif px-8 py-3 rounded-2xl shadow-md">
+        Tim Kami
+      </h2>
+      <p class="text-gray-600 mt-4 text-lg">Orang-orang luar biasa di balik <span class="text-green-700 font-semibold">CocoWrap</span></p>
+    </div>
+
+    <!-- 🌱 Paragraf Perkenalan -->
+    <div class="max-w-4xl mx-auto mb-16">
+      <p class="text-lg text-gray-700 leading-relaxed">
+        Perkenalkan kami, tim di balik <span class="font-semibold text-green-800">CocoWrap</span>: Bubble Wrap Biodegradable dari Selulosa Sabut Kelapa Bersifat Hidrofobik untuk Ketahanan Lembap dan Compostable🫧  
+        <br><br>
+        Inilah kami, mahasiswa <span class="font-semibold text-green-800">Universitas Gadjah Mada</span> dari berbagai program studi yang berbeda, tetapi membawa semangat yang sama. Kami berusaha mewujudkan suatu ide menjadi nyata, dengan menggabungkan berbagai disiplin ilmu:
+Teknik, Farmasi, Teknologi Pertanian, serta Ekonomika & Bisnis yang bergabung dalam <span class="font-semibold text-green-800">PKM-K 2025</span>.
+        <br><br>
+        Bersama, kami berkomitmen untuk menciptakan solusi inovatif yang tidak hanya bermanfaat bagi masyarakat, tetapi juga ramah lingkungan. Dengan latar belakang yang beragam, kami percaya bahwa kekuatan kolaborasi adalah kunci untuk menghadirkan perubahan positif melalui <span class="font-semibold text-green-800">CocoWrap</span>.
+      </p>
+    </div>
+
+    <!-- Grid Tim -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+      
+      <!-- Gopal -->
+      <div class="group relative bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-green-100 overflow-hidden hover:-translate-y-2">
+        <div class="relative overflow-hidden">
+          <img src="gambar/gopal.png" alt="I Komang Gopal" class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end justify-center pb-4">
+            <a href="https://www.instagram.com/gopaldavinsi/?utm_source=ig_web_button_share_sheet" target="_blank" class="bg-white/90 text-gray-900 px-4 py-2 rounded-full text-sm font-medium shadow hover:bg-white transition">Instagram</a>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-green-900">I Komang Gopal Davinsi</h3>
+          <p class="text-sm text-gray-500">CEO • Teknik Industri</p>
+        </div>
+      </div>
+
+      <!-- Rifqi -->
+      <div class="group relative bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-green-100 overflow-hidden hover:-translate-y-2">
+        <div class="relative overflow-hidden">
+          <img src="gambar/rifqi.png" alt="Muhammad Rifqi" class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end justify-center pb-4">
+            <a href="https://www.instagram.com/mrifqi1760?utm_source=ig_web_button_share_sheet" target="_blank" class="bg-white/90 text-gray-900 px-4 py-2 rounded-full text-sm font-medium shadow hover:bg-white transition">Instagram</a>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-green-900">Muhammad Rifqi</h3>
+          <p class="text-sm text-gray-500">CTO • Teknik Industri</p>
+        </div>
+      </div>
+
+      <!-- Kavina -->
+      <div class="group relative bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-green-100 overflow-hidden hover:-translate-y-2">
+        <div class="relative overflow-hidden">
+          <img src="gambar/kavina.png" alt="Kavina Nitiakevala Akbari" class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end justify-center pb-4">
+            <a href="https://www.instagram.com/kavin.kvn?utm_source=ig_web_button_share_sheet" target="_blank" class="bg-white/90 text-gray-900 px-4 py-2 rounded-full text-sm font-medium shadow hover:bg-white transition">Instagram</a>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-green-900">Kavina Nitiakevala Akbari</h3>
+          <p class="text-sm text-gray-500">CPO • Farmasi</p>
+        </div>
+      </div>
+
+      <!-- Umi -->
+      <div class="group relative bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-green-100 overflow-hidden hover:-translate-y-2">
+        <div class="relative overflow-hidden">
+          <img src="gambar/Olin.png" alt="Umi Muthoharoh" class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end justify-center pb-4">
+            <a href="https://www.instagram.com/um.mthrhh_?utm_source=ig_web_button_share_sheet" target="_blank" class="bg-white/90 text-gray-900 px-4 py-2 rounded-full text-sm font-medium shadow hover:bg-white transition">Instagram</a>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-green-900">Umi Muthoharoh</h3>
+          <p class="text-sm text-gray-500">CFO • Akuntansi</p>
+        </div>
+      </div>
+
+      <!-- Lidya -->
+      <div class="group relative bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-green-100 overflow-hidden hover:-translate-y-2">
+        <div class="relative overflow-hidden">
+          <img src="gambar/Lidya.png" alt="Lidya Rahmadhani" class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end justify-center pb-4">
+            <a href="https://www.instagram.com/_lidyarahmadhani?utm_source=ig_web_button_share_sheet" target="_blank" class="bg-white/90 text-gray-900 px-4 py-2 rounded-full text-sm font-medium shadow hover:bg-white transition">Instagram</a>
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-lg font-semibold text-green-900">Lidya Rahmadhani</h3>
+          <p class="text-sm text-gray-500">CMO • Teknologi Industri Pertanian</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+      <!-- 🌿 PUBLIKASI / MEDIA -->
+<section id="media" class="relative py-24 bg-gradient-to-b from-white via-green-50 to-white overflow-hidden" data-aos="fade-up">
+
+  <!-- Dekorasi Background -->
+  <div class="absolute -top-20 -left-20 w-72 h-72 bg-green-100 rounded-full blur-3xl opacity-40 -z-10"></div>
+  <div class="absolute bottom-0 right-0 w-80 h-80 bg-green-200 rounded-full blur-3xl opacity-30 -z-10"></div>
+
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <!-- Judul & Intro -->
+    <h2 class="text-4xl md:text-5xl font-serif font-bold text-green-900 mb-4">CocoWrap di Mata Media</h2>
+    <p class="text-gray-600 text-lg max-w-2xl mx-auto mb-16 leading-relaxed">
+      Perjalanan <span class="text-green-700 font-semibold">CocoWrap</span> dalam menghadirkan solusi kemasan ramah lingkungan
+      telah menarik perhatian berbagai media nasional.  
+      Kami bangga bisa berbagi cerita, inovasi, dan semangat hijau kami untuk bumi 🌏.
+    </p>
+
+    <!-- Grid Publikasi -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+
+      <!-- NetralNews -->
+      <a href="https://www.netralnews.com/mahasiswa-ugm-sulap-limbah-sabut-kelapa-jadi-bubble-wrap-ramah-lingkungan/OUR4Vi9GK2Z1dXZOM2NTQlJZS1p6dz09" 
+         target="_blank" 
+         class="group relative overflow-hidden bg-white rounded-3xl shadow-lg border border-green-100 hover:-translate-y-2 transition-all duration-500 hover:shadow-2xl">
+        <div class="p-8 text-left">
+          <h3 class="font-semibold text-2xl text-green-800 mb-3 group-hover:text-green-900 transition">📰 NNC NetralNews</h3>
+          <p class="text-gray-700 text-base leading-relaxed mb-4 italic">
+            “Mahasiswa UGM Sulap Limbah Sabut Kelapa Jadi Bubble Wrap Ramah Lingkungan”
+          </p>
+          <p class="text-sm text-green-700 font-medium">Baca selengkapnya →</p>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-green-600/0 via-green-100/0 to-green-200/0 group-hover:via-green-50 group-hover:to-green-100 transition-all duration-700"></div>
+      </a>
+      
+      <!-- Jatengku -->
+      <a href="https://jatengku.com/tren-kemasan-zero-waste-inovasi-mahasiswa-ugm-ubah-sabut-kelapa-jadi-cocowrap/" 
+         target="_blank" 
+         class="group relative overflow-hidden bg-white rounded-3xl shadow-lg border border-green-100 hover:-translate-y-2 transition-all duration-500 hover:shadow-2xl">
+        <div class="p-8 text-left">
+          <h3 class="font-semibold text-2xl text-green-800 mb-3 group-hover:text-green-900 transition">📰 Jatengku</h3>
+          <p class="text-gray-700 text-base leading-relaxed mb-4 italic">
+            “Tren Kemasan Zero Waste: Inovasi Mahasiswa UGM Ubah Sabut Kelapa Jadi CocoWrap”
+          </p>
+          <p class="text-sm text-green-700 font-medium">Baca selengkapnya →</p>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-green-600/0 via-green-100/0 to-green-200/0 group-hover:via-green-50 group-hover:to-green-100 transition-all duration-700"></div>
+      </a>
+
+      <!-- FT UGM -->
+      <a href="https://ft.ugm.ac.id/cocowrap-inovasi-mahasiswa-ugm-sebagai-solusi-atas-ketergantungan-plastik-dalam-industri-kemasan/#" 
+         target="_blank" 
+         class="group relative overflow-hidden bg-white rounded-3xl shadow-lg border border-green-100 hover:-translate-y-2 transition-all duration-500 hover:shadow-2xl">
+        <div class="p-8 text-left">
+          <h3 class="font-semibold text-2xl text-green-800 mb-3 group-hover:text-green-900 transition">📰 FT UGM</h3>
+          <p class="text-gray-700 text-base leading-relaxed mb-4 italic">
+            “CocoWrap: Inovasi Mahasiswa UGM sebagai Solusi atas Ketergantungan Plastik dalam Industri Kemasan”
+          </p>
+          <p class="text-sm text-green-700 font-medium">Baca selengkapnya →</p>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-green-600/0 via-green-100/0 to-green-200/0 group-hover:via-green-50 group-hover:to-green-100 transition-all duration-700"></div>
+      </a>
+      
+      <!-- Geotimes -->
+      <a href="https://geotimes.id/opini/cocowrap-inovasi-pkm-k-ugm-untuk-atasi-sampah-plastik/" 
+         target="_blank" 
+         class="group relative overflow-hidden bg-white rounded-3xl shadow-lg border border-green-100 hover:-translate-y-2 transition-all duration-500 hover:shadow-2xl">
+        <div class="p-8 text-left">
+          <h3 class="font-semibold text-2xl text-green-800 mb-3 group-hover:text-green-900 transition">📰 Geotimes Indonesia</h3>
+          <p class="text-gray-700 text-base leading-relaxed mb-4 italic">
+            “CocoWrap: Inovasi PKM-K UGM untuk Atasi Sampah Plastik”
+          </p>
+          <p class="text-sm text-green-700 font-medium">Baca selengkapnya →</p>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-green-600/0 via-green-100/0 to-green-200/0 group-hover:via-green-50 group-hover:to-green-100 transition-all duration-700"></div>
+      </a>
+
+      <!-- Kompasiana -->
+      <a href="https://www.kompasiana.com/lidyarahmadhani/68d508f8ed64151731553634/tim-pkm-k-ugm-kembangkan-cocowrap-kemasan-ramah-lingkungan-dari-sabut-kelapa" 
+         target="_blank" 
+         class="group relative overflow-hidden bg-white rounded-3xl shadow-lg border border-green-100 hover:-translate-y-2 transition-all duration-500 hover:shadow-2xl">
+        <div class="p-8 text-left">
+          <h3 class="font-semibold text-2xl text-green-800 mb-3 group-hover:text-green-900 transition">🗞️ Kompasiana</h3>
+          <p class="text-gray-700 text-base leading-relaxed mb-4 italic">
+            “Tim PKM-K UGM Kembangkan CocoWrap, Kemasan Ramah Lingkungan dari Sabut Kelapa”
+          </p>
+          <p class="text-sm text-green-700 font-medium">Baca selengkapnya →</p>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-green-600/0 via-green-100/0 to-green-200/0 group-hover:via-green-50 group-hover:to-green-100 transition-all duration-700"></div>
+      </a>
+
+    </div>
+
+    <!-- Call to Action / Highlight -->
+    <div class="mt-16">
+      <p class="text-gray-700 text-lg">
+        Kami percaya, setiap cerita yang dipublikasikan adalah langkah kecil menuju perubahan besar.  
+        <span class="text-green-700 font-semibold">Terima kasih telah menjadi bagian dari perjalanan CocoWrap 🌿</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- 🌿 CONTACT + FOOTER SECTION -->
+<section id="contact" class="py-20 px-6 bg-[#f5f9f6] relative z-10" data-aos="fade-up">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-bold font-serif text-green-900 mb-4">Kontak Kami</h2>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-10">
+      Ingin bekerja sama, berdiskusi, atau sekadar menyapa? Kirim pesanmu di sini 🌿
+    </p>
+
+    <!-- ✅ GRID HANYA UNTUK FORM & KONTAK -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+      
+      <!-- 📬 FORM -->
+      <form id="contact-form" class="bg-white shadow-lg rounded-2xl p-8 text-left space-y-4">
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nama</label>
+          <input type="text" id="name" name="name" required placeholder="Tulis nama kamu"
+            class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-green-600 outline-none" />
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+          <input type="email" id="email" name="email" required placeholder="Alamat email aktif"
+            class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-green-600 outline-none" />
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Pesan</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tulis pesan kamu..."
+            class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-green-600 outline-none"></textarea>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-green-700 hover:bg-green-800 text-white font-semibold py-3 rounded-lg transition">
+          Kirim Pesan
+        </button>
+        <p class="form-status text-center text-sm text-gray-500 mt-3"></p>
+      </form>
+
+      <!-- 🌍 CONTACT INFO + SOSMED -->
+      <div class="bg-white shadow-lg rounded-2xl p-8 text-left space-y-6 border border-green-100">
+
+        <!-- 📍 Alamat -->
+        <div class="flex items-center space-x-4">
+          <i class="fa-solid fa-location-dot text-green-700 text-2xl"></i>
+          <div>
+            <h4 class="font-semibold text-gray-800">Alamat</h4>
+            <p class="text-gray-600 text-sm">Jl. Kaliurang KM 5, Sleman, Yogyakarta</p>
+          </div>
+        </div>
+
+        <!-- 📧 Email -->
+        <div class="flex items-center space-x-4">
+          <i class="fa-solid fa-envelope text-green-700 text-2xl"></i>
+          <div>
+            <h4 class="font-semibold text-gray-800">Email</h4>
+            <p class="text-gray-600 text-sm">cocowrap999@gmail.com</p>
+          </div>
+        </div>
+
+        <!-- 🌿 Ikuti Kami -->
+        <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-6 shadow-lg border border-green-200 hover:shadow-xl transition-all duration-500">
+          <h4 class="text-2xl font-bold text-green-800 mb-4 text-center tracking-wide">
+            🌿 Ikuti Kami
+          </h4>
+
+          <p class="text-gray-600 text-center mb-6 text-sm">
+            Tetap terhubung dengan <span class="font-semibold text-green-700">CocoWrap</span> untuk update terbaru dan inovasi ramah lingkungan kami!
+          </p>
+
+          <div class="grid grid-cols-3 gap-6 justify-items-center">
+            <!-- 🌸 Instagram -->
+            <a href="https://www.instagram.com/cocowrap_pkmkugm?igsh=MXZjN2FqNzNqaHdoaw==" target="_blank"
+              class="flex flex-col items-center justify-center bg-gradient-to-tr from-pink-500 via-red-500 to-yellow-500 rounded-2xl w-24 h-24 text-white shadow-md hover:shadow-2xl transform hover:scale-110 transition-all duration-300">
+              <i class="fab fa-instagram text-3xl mb-1"></i>
+              <span class="text-sm font-medium">Instagram</span>
+            </a>
+
+            <!-- 🎵 TikTok -->
+            <a href="https://www.tiktok.com/@cocowrap_pkmkugm?_t=ZS-901B2jx950h&_r=1" target="_blank"
+              class="flex flex-col items-center justify-center bg-black rounded-2xl w-24 h-24 text-white shadow-md hover:shadow-2xl transform hover:scale-110 transition-all duration-300">
+              <i class="fab fa-tiktok text-3xl mb-1"></i>
+              <span class="text-sm font-medium">TikTok</span>
+            </a>
+
+            <!-- 🔴 YouTube -->
+            <a href="https://youtube.com/@cocowrap_pkmkugm?si=rocx27LVqwuzRTpz" target="_blank"
+              class="flex flex-col items-center justify-center bg-[#FF0000] rounded-2xl w-24 h-24 text-white shadow-md hover:shadow-2xl transform hover:scale-110 transition-all duration-300">
+              <i class="fab fa-youtube text-3xl mb-1"></i>
+              <span class="text-sm font-medium">YouTube</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div> <!-- ✅ GRID DITUTUP DI SINI -->
+
+  </div>
+</section>
+
+    <!-- 🌎 PESAN CINTA UNTUK BUMI -->
+<div class="relative py-20 bg-gradient-to-b from-[#f7fcf8] to-[#f0f7f2]">
+  <div class="max-w-4xl mx-auto text-center px-6">
+    <h2 class="text-4xl font-extrabold text-green-800 mb-6">
+      Pesan Cinta untuk Bumi
+    </h2>
+    <p class="text-lg text-gray-700 leading-relaxed">
+      Setiap langkah kecil yang kita ambil hari ini adalah hadiah untuk masa depan bumi.  
+      Melalui inovasi sederhana dan tindakan nyata, kita bisa menjaga alam tetap hidup, lestari, dan berarti.
+      Bersama CocoWrap, mari wujudkan perubahan yang dimulai dari kepedulian.
+    </p>
+  </div>
+</div>
+
+  <!-- 🌿 Isi -->
+  <div class="relative z-10 max-w-3xl mx-auto px-6">
+    <h2 class="text-4xl md:text-5xl font-serif font-bold text-green-900 mb-6 leading-tight">
+      Bungkus Produkmu, Lindungi Bumi 🌏
+    </h2>
+
+    <p class="text-lg md:text-xl text-gray-700 font-serif italic leading-relaxed mb-8">
+      “Setiap langkah kecil menuju keberlanjutan adalah investasi besar bagi masa depan bumi kita.  
+      Dengan <span class="text-green-700 font-semibold">CocoWrap</span>, kamu bukan hanya membungkus produk —  
+      kamu membungkus harapan untuk dunia yang lebih hijau dan bersih.”
+    </p>
+
+    <a href="#product"
+      class="inline-flex items-center gap-2 bg-green-700 hover:bg-green-800 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-md hover:shadow-lg transition-all duration-300">
+      Pack it Green! 🌿
+    </a>
+  </div>
+
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0); opacity: 1; }
+      50% { transform: translateY(-15px); opacity: 0.9; }
+    }
+  </style>
+</div>
+
+<!-- =========================
+     🌿 AESTHETIC FOOTER — CocoWrap
+     ========================= -->
+<div class="relative bg-gradient-to-b from-[#f5f3ef] to-[#ecf4ed] border-t border-green-100 pt-16 pb-10">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+      <!-- 🍂 Kolom 1 -->
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="p-3 rounded-full bg-green-700 shadow-lg">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="white">
+              <path d="M12 2c3 0 6 2 6 6 0 3.5-3 6-6 6s-6-2.5-6-6c0-4 3-6 6-6z" />
+              <path d="M5 22s3-4 7-4 7 4 7 4" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-green-900">CocoWrap</h3>
+        </div>
+        <p class="text-gray-700 text-sm leading-relaxed mb-4">
+          Kemasan alami & ramah lingkungan untuk masa depan yang lebih hijau. 🌿  
+          Bungkus produkmu, lindungi bumi.
+        </p>
+        <a href="https://id.shp.ee/4em5AQn" target="_blank"
+           class="inline-flex items-center gap-2 bg-green-700 hover:bg-green-800 text-white px-5 py-2.5 rounded-lg shadow-md transition-transform hover:-translate-y-1">
+          🛒 <span class="font-medium">Beli Sekarang</span>
+        </a>
+      </div>
+
+      <!-- ✉️ Kolom 2 -->
+      <div class="bg-white/80 backdrop-blur-sm rounded-2xl shadow-md p-6">
+        <h4 class="text-lg font-semibold text-green-900 mb-2">Newsletter</h4>
+        <p class="text-sm text-gray-700 mb-4">Dapatkan tips eco-living & promo eksklusif. Kami kirim secukupnya — tanpa spam.</p>
+        <form id="newsletter" class="flex gap-2">
+          <input type="email" required placeholder="Email kamu"
+                 class="flex-1 px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-green-600 outline-none" />
+          <button type="submit"
+                  class="bg-green-700 hover:bg-green-800 text-white px-5 py-2.5 rounded-lg shadow-sm transition">
+            Subscribe
+          </button>
+        </form>
+        <p id="newsletter-msg" class="mt-3 text-green-700 text-sm hidden">Terima kasih! 🌱</p>
+      </div>
+
+      <!-- 🌐 Kolom 3 -->
+      <div>
+        <h4 class="text-lg font-semibold text-green-900 mb-3">Ikuti Kami</h4>
+        <div class="flex gap-3 mb-6">
+          <a href="https://www.instagram.com/cocowrap_pkmkugm" target="_blank"
+             class="w-10 h-10 flex items-center justify-center rounded-full bg-gradient-to-tr from-pink-500 via-red-500 to-yellow-400 text-white shadow hover:scale-110 transition">
+            <i class="fab fa-instagram"></i>
+          <a>
+          <a href="https://www.tiktok.com/@cocowrap_pkmkugm" target="_blank"
+             class="w-10 h-10 flex items-center justify-center rounded-full bg-black text-white shadow hover:scale-110 transition">
+            <i class="fab fa-tiktok"></i>
+          <a>
+          <a href="https://youtube.com/@cocowrap_pkmkugm" target="_blank"
+             class="w-10 h-10 flex items-center justify-center rounded-full bg-red-600 text-white shadow hover:scale-110 transition">
+            <i class="fab fa-youtube"></i>
+          <a>
+        <div>
+
+        <h5 class="text-sm font-semibold text-green-900 mb-2">Quick Links</h5>
+        <ul class="space-y-2 text-gray-700 text-sm">
+          <li><a href="#about" class="hover:text-green-800 transition">Tentang Kami</a></li>
+          <li><a href="#product" class="hover:text-green-800 transition">Produk</a></li>
+          <li><a href="#media" class="hover:text-green-800 transition">Publikasi</a></li>
+          <li><a href="#contact" class="hover:text-green-800 transition">Kontak</a></li>
+        <ul>
+      </div>
+    </div>
+
+    <!-- 🔸 Copyright -->
+    <div class="mt-12 pt-6 border-t border-green-200 text-center text-gray-600 text-sm">
+      <p>© 2025 <span class="font-semibold text-green-900">CocoWrap</span>. All rights reserved.</p>
+      <p class="text-xs text-gray-500 mt-1">Made with ❤️ — Bungkus Produkmu, Bukan Bumi. <span class="font-semibold text-green-800">Pack it Green!</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ✨ JS Newsletter Feedback -->
+<script>
+  const newsletter = document.getElementById('newsletter');
+  const msg = document.getElementById('newsletter-msg');
+  if (newsletter) {
+    newsletter.addEventListener('submit', (e) => {
+      e.preventDefault();
+      msg.classList.remove('hidden');
+      newsletter.reset();
+      setTimeout(() => msg.classList.add('hidden'), 3000);
+    });
+  }
+</script>
+
+<!-- ✅ Tambahkan ini di CSS custom kamu kalau footer masih ketutupan -->
+<style>
+  body {
+    overflow-y: auto !important;
+  }
+
+  footer {
+    display: block !important;
+    visibility: visible !important;
+    position: relative;
+    z-index: 10;
+  }
+</style>
+
+  <!-- Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    const slider = document.getElementById("slider");
+    const navLinks = document.querySelectorAll(".nav-link");
+
+    navLinks.forEach(link => {
+      link.addEventListener("click", e => {
+        e.preventDefault();
+        const index = parseInt(link.dataset.slide);
+        slider.style.transform = `translateX(-${index * 100}vw)`;
+
+        navLinks.forEach(l => l.classList.remove("active"));
+        link.classList.add("active");
+      });
+    });
+  </script>
+
+  <script>
+  document.querySelectorAll('header nav a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      const target = document.querySelector(targetId);
+
+      if (target) {
+        // Hitung tinggi header supaya nggak ketimpa
+        const headerOffset = document.querySelector('header').offsetHeight;
+        const elementPosition = target.getBoundingClientRect().top;
+        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+        // Scroll halus langsung ke atas section
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const home = document.querySelector("#home");
+    const contact = document.querySelector("#contact");
+
+    function checkScrollLock() {
+      const scrollPosition = window.scrollY;
+      const windowHeight = window.innerHeight;
+
+      // Cek posisi di Home
+      const homeTop = home.offsetTop;
+      const homeBottom = homeTop + home.offsetHeight;
+
+      // Cek posisi di Contact
+      const contactTop = contact.offsetTop;
+      const contactBottom = contactTop + contact.offsetHeight;
+
+      if (
+        (scrollPosition >= homeTop && scrollPosition < homeBottom) ||
+        (scrollPosition >= contactTop && scrollPosition < contactBottom)
+      ) {
+        document.body.style.overflow = "hidden"; // matikan scroll
+      } else {
+        document.body.style.overflow = ""; // hidupkan scroll lagi
+      }
+    }
+
+    window.addEventListener("scroll", checkScrollLock);
+    checkScrollLock();
+  });
+</script>
+
+
+</body>
+</html>
